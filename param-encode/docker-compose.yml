@@ -1,0 +1,8 @@
+services:
+  flask:
+    build: ./flask
+  
+  proxy:
+    build: ./proxy
+    ports:
+      - 5000:80

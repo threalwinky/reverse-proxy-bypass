@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  app:
+    build: ./app
+    depends_on:
+      - proxy
+
+  proxy:
+    build: ./proxy
+    ports:
+      - 5000:80

@@ -1,0 +1,14 @@
+version: '3'
+
+services:
+  re-gecko:
+    build:
+      context: ./nginx
+    ports:
+      - 8001:80
+    restart: always
+    volumes:
+      - ./flag:/flag
+  inner:
+    build:
+      context: ./inner

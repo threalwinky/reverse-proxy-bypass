@@ -1,0 +1,8 @@
+services:
+  tomcat:
+    build: ./tomcat
+  
+  proxy:
+    build: ./proxy
+    ports:
+      - 5000:80

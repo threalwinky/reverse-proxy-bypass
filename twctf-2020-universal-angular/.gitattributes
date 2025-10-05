@@ -1,0 +1,3 @@
+k8s/ export-ignore
+.gitattributes export-ignore
+skaffold.yaml export-ignore
